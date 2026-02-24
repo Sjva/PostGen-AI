@@ -1,0 +1,33 @@
+license:
+  name: MIT License
+  spdx_id: MIT
+  url: https://opensource.org/licenses/MIT
+  year: 2026
+  holder: Vyacheslav
+---
+
+# 🚫 .gitignore
+
+```gitignore
+# dependencies
+node_modules/
+
+# environment variables
+.env
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# editor configs
+.vscode/
+.idea/
+
+# build artifacts
+dist/
+build/

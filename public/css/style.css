@@ -1,0 +1,146 @@
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont;
+      background: linear-gradient(135deg, #141e30, #243b55);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .card {
+      background: #fff;
+      max-width: 720px;
+      width: 100%;
+      padding: 36px;
+      border-radius: 18px;
+      box-shadow: 0 30px 60px rgba(0,0,0,.25);
+      box-sizing: border-box;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 30px;
+    }
+
+    .subtitle {
+      color: #666;
+      margin-bottom: 24px;
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 120px;
+      max-height: 260px;
+      resize: vertical;
+      padding: 14px;
+      margin-bottom: 14px;
+      font-size: 15px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+    }
+
+    select {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 14px;
+      font-size: 15px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    textarea:focus, select:focus {
+      outline: none;
+      border-color: #243b55;
+    }
+
+    button {
+      padding: 14px;
+      font-size: 16px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .generate-btn {
+      width: 100%;
+      background: #243b55;
+      color: white;
+      margin-top: 6px;
+    }
+
+    .generate-btn:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    .result {
+      margin-top: 24px;
+      background: #f4f4f4;
+      padding: 18px;
+      border-radius: 12px;
+      white-space: pre-wrap;
+      font-size: 15px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .copy-btn {
+      background: #2c7be5;
+      color: white;
+      flex: 1;
+    }
+
+    .clear-btn {
+      background: #e0e0e0;
+      color: #333;
+      flex: 1;
+    }
+
+    .copy-btn:hover {
+      background: #1a5fb4;
+    }
+
+    .clear-btn:hover {
+      background: #d5d5d5;
+    }
+
+    .copied {
+      font-size: 13px;
+      color: #27ae60;
+      margin-top: 8px;
+    }
+
+    .footer {
+      margin-top: 20px;
+      font-size: 12px;
+      color: #777;
+      text-align: center;
+    }
+
+    /* Адаптивність для мобільних */
+    @media (max-width: 640px) {
+      .card {
+        padding: 22px;
+        border-radius: 14px;
+      }
+      h1 {
+        font-size: 24px;
+      }
+      textarea {
+        min-height: 100px;
+        font-size: 14px;
+      }
+      button {
+        font-size: 15px;
+        padding: 12px;
+      }
+    }
+  

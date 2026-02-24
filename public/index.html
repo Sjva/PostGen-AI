@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PostGen AI</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="icon" href="img/favicon.jpg" type="image/x-icon">
+
+  <script src="js/vue.global.prod.js"></script>
+
+   <!-- Підключення стилів -->
+  <link rel="stylesheet" href="css/style.css" />
+
+</head>
+
+<body>
+<div id="app" class="card">
+  <h1>🤖 PostGen AI</h1>
+  <p class="subtitle">AI-powered social media post generator (Groq · LLaMA 3.1)</p>
+
+  <div v-if="error" class="error">{{ error }}</div>
+
+  <textarea
+    v-model="topic"
+    placeholder="Enter a topic or idea (min 5 characters)…"
+  ></textarea>
+
+  <select v-model="platform">
+    <option>Facebook</option>
+    <option>LinkedIn</option>
+    <option>Instagram</option>
+  </select>
+
+  <select v-model="tone">
+    <option>Friendly</option>
+    <option>Professional</option>
+    <option>Marketing</option>
+  </select>
+
+  <select v-model="language">
+    <option value="Ukrainian">Ukrainian 🇺🇦</option>
+    <option value="English">English 🇬🇧</option>
+    <option value="Polish">Polish 🇵🇱</option>
+  </select>
+
+  <button
+    class="generate-btn"
+    @click="generate"
+    :disabled="loading"
+  >
+    {{ loading ? "Generating..." : "Generate Post" }}
+  </button>
+
+  <div v-if="result" class="result">
+    {{ result }}
+
+    <div class="actions">
+      <button class="copy-btn" @click="copyText">📋 Copy</button>
+      <button class="clear-btn" @click="clearAll">🧹 Clear</button>
+    </div>
+
+    <div v-if="copied" class="copied">
+      ✅ Copied to clipboard
+    </div>
+  </div>
+
+  <div class="footer">
+    Built with Vue 3 · Groq LLaMA 3.1
+  </div>
+</div>
+
+<script src="js/request.js"></script>
+</body>
+</html>

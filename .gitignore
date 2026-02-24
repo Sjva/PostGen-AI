@@ -1,0 +1,12 @@
+/.idea
+/.git
+.idea
+/.vscode
+.vscode/
+.idea/
+.git
+dist
+node_modules
+./node_modules
+.env
+/workspace.xml
